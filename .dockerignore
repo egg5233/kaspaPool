@@ -1,0 +1,8 @@
+.git
+.github
+certs/
+*.pem
+*.jsonl
+config.json
+config.*.json
+!config.example.json

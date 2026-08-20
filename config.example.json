@@ -1,0 +1,71 @@
+{
+  "serverID": "pool-1",
+  "coin": {
+    "name": "kaspa",
+    "symbol": "KAS",
+    "reward": "POW",
+    "testnet": false
+  },
+  "blockRefreshInterval": 500,
+  "templateAddresses": [
+    "kaspa:your-pool-payout-address",
+    "kaspa:your-alternate-payout-address"
+  ],
+  "nonces": [
+    "a1b2c3",
+    "d4e5f6",
+    "0a1b2c"
+  ],
+  "api": {
+    "host": "127.0.0.1",
+    "port": 8117
+  },
+  "banning": {
+    "time": 600,
+    "invalidPercent": 50,
+    "checkThreshold": 500,
+    "purgeInterval": 300,
+    "susCountForMiner": 5,
+    "susCountForOther": 3,
+    "permaBanCount": 3
+  },
+  "ports": {
+    "3032": {
+      "diff": 8,
+      "varDiff": {
+        "minDiff": 8,
+        "maxDiff": 512,
+        "targetTime": 15,
+        "retargetTime": 90,
+        "x2mode": false,
+        "maxTargetTime": 18,
+        "minTargetTime": 12
+      }
+    },
+    "3033": {
+      "diff": 4096,
+      "isAsic": true,
+      "tls": {
+        "certFile": "certs/fullchain.pem",
+        "keyFile": "certs/privkey.pem"
+      }
+    }
+  },
+  "daemons": [
+    {
+      "host": "127.0.0.1",
+      "port": 16110
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 16210
+    }
+  ],
+  "storage": {
+    "network": "tcp",
+    "host": "127.0.0.1",
+    "port": 6379,
+    "password": "",
+    "db": 0
+  }
+}

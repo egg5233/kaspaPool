@@ -1,0 +1,23 @@
+# Build artifacts
+/kaspaPool
+*.log
+
+# Runtime configuration (contains RPC and Redis credentials)
+config.json
+*.local.json
+
+# TLS certificates and private keys
+certs/
+*.pem
+*.cer
+*.key
+
+# IDE
+.idea/
+.vscode/
+
+# Found-block outbox written when Redis is unavailable
+failed-block-records.jsonl
+
+# Test coverage output
+cover.out
